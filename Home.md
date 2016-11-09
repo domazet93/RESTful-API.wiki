@@ -6,10 +6,15 @@ The server-side implementation of the API should use Express.js
 **Genres**
 
 `GET /api/genres` list all available genres 
+
 `GET /api/genres/:_id` list only one genre from database by id param
+
 `POST /api/genres` add genre by name
+
 `PUT /api/genres/:_id` update genre with particular id  
+
 `DELETE /api/genres/:_id` delete genre 
+
 
 **Movies**
 
